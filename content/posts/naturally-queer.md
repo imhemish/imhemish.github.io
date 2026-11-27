@@ -1,6 +1,6 @@
 +++
 title = "A Mannat (मन्नत) That Backfired: Nature Works in Mysterious Ways"
-description = "Some prayers get answered, just not the way you expected, because, well nature."
+description = "Some prayers get answered, just not the way you expected, because, well uhm, nature."
 date = "2026-11-28"
 hidden = true
 [taxonomies]
